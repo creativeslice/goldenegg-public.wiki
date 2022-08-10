@@ -1,9 +1,9 @@
 ## WordPress root-level configuration settings.
 
-```
 // use any # instead of false
-define('WP_POST_REVISIONS', false);
+```define('WP_POST_REVISIONS', false);```
 
+```
 // development, staging, production
 define('WP_ENVIRONMENT_TYPE', 'development'); 
 
